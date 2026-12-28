@@ -1,4 +1,4 @@
-% \LaTeX-Main\
+% !TEX TS-program = lualatex
 %% The LaTeX package genealogytree - version 2.3.0 (2023/03/09)
 %% Example
 %%
@@ -24,8 +24,10 @@
 \usepackage{lmodern}
 \usepackage[paperwidth=450mm,paperheight=180mm]{geometry}
 \usepackage[english]{babel}
+\usepackage{hyperref}
 \usepackage[all]{genealogytree}
 \gtrset{language=dutch}
+\usepackage[svgnames]{xcolor}
 
 \usetikzlibrary{backgrounds}
 
@@ -36,27 +38,98 @@
   pdfkeywords={genealogy, trees}
 }
 
+%%%%% internet Links
+% https://gw.geneanet.org/janthorbecke_w
+% 
+% https://www.genealogieonline.nl/stamboom-lobe/I20386.php#tab-directe-familie 
+% https://www.openarchieven.nl/search.php?name=Hendrik+Christiaan+Herman+Thorbecke
+% https://www.wikitree.com/wiki/Special:SearchPerson
+%%%%%
+
 \gtrset{language=english}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{document}
 
 \begin{inctext}
+  \tcbset{
+male/.style={sharp corners,colframe=blue,colback=blue!10,
+watermark text=\gtrSymbolsSetDraw{blue!30}},
+female/.style={arc=4pt,colframe=red,colback=red!10,
+watermark text=\gtrSymbolsSetDraw{red!30}},
+neuter/.style={arc=2pt,colframe=black!80!white,colback=black!5,
+watermark text=\gtrSymbolsSetDraw{black!20}},
+}%
+
 \begin{tikzpicture}
 
 \genealogytreeinput[
   template=database pole, 
   parent distance in child graph=0.5mm,
+  database format=medium marriage above,
 %  family distance=2mm,
   date format=dd.mm.yyyy,
   nick code=\flqq #1\frqq,
   level 0/.style={level distance=1cm},
-%  options for node={Cristine}{pivot=both,box={colback=green!50}}
-%  tcbset={male/.style={sharp corners},female/.style={circular arc}},
+%  level/.style={node={show=level #1}},
+%  tcbset={male/.style={sharp corners,colframe=green},female/.style={arc=4pt,colframe=red}},
+tcbset={bleach p/.code={%
+\gtrifpnode{\tcbset{enhanced jigsaw,opacityback=0.6}}{}%
+}},
+%options for subtree={FriedrichAugustWillem1839}{
+%  box={
+%  colback=red!30!white, 
+%  code={\gtriffemale{\tcbset{colback=red!15!white}}{}},
+%  bleach p
+%  }
+%},
+options for subtree={AndreasHenrich1762}{
+   box={
+     colback=green!70!white, 
+     code={\gtriffemale{\tcbset{colback=green!30!white}}{}},
+     bleach p
+   }
+},
+options for subtree={JanEverhard1756}{
+  box={
+    colback=blue!30!white,
+    code={\gtriffemale{\tcbset{colback=blue!15!white}}{}},
+    bleach p
+  }
+},
+options for subtree={Matthias1656}{
+  box={
+    colback=red!30!white,
+    code={\gtriffemale{\tcbset{colback=red!15!white}}{}},
+    bleach p
+  }
+},
+options for subtree={DanielFranz1731}{
+  box={
+    colback=cyan!40!white,
+    code={\gtriffemale{\tcbset{colback=cyan!15!white}}{}},
+    bleach p
+  }
+},
+options for subtree={PhilippFriedrichWilhelm1736}{
+  box={
+    colback=violet!40!white,
+    code={\gtriffemale{\tcbset{colback=violet!15!white}}{}},
+    bleach p
+  }
+},
+options for subtree={JohanRudolf1798}{ box={ colframe=DarkOrchid, colback=DarkOrchid!55, bleach p } },
+after tree={\node[font=\scriptsize\itshape,text width=1.8cm,below left,
+fill=white,fill opacity=0.4,text opacity=1]
+at ([xshift=1cm,yshift=2cm]current bounding box.south east) {\gtrSymbolsLegend};},
 ]{thorbecke.graph}
 
 
-  \draw[double, distance=2pt, thick, blue, dotted] (CristineParent.east) -- ++(0,2.3) -|  (CristineChild.west);
+\draw[double, distance=2pt, thick, blue, dotted] (CristineParent.east) -- ++(0,2.3) -|  (CristineChild.west);
+
+%\node[draw=red,fill=red!20,fill opacity=0.25,inner sep=0.5mm,
+%pin={[pin edge=red]right:subtree with id AugustFranzGerm},
+%fit to subtree=AugustFranzGerm] {};
 
 %
 \begin{scope}[on background layer]
@@ -92,8 +165,11 @@
 %  \end{tcolorbox}
 %};
 
+\node[below right, inner sep=0pt] at ([xshift=1cm,yshift=-1cm]current bounding box.north west)
+  {\includegraphics[width=4cm]{Thorbecke-wappen.pdf}};
+
 \node[above right] at ([xshift=-6cm,yshift=-7cm]current bounding box.north east)
-  {\includegraphics[width=4cm]{IMG_3212.jpeg}};
+  {\includegraphics[width=4cm]{IMG_3239.pdf}};
 
 \node[above left] at ([xshift=-1cm,yshift=1cm]current bounding box.south east)
   {\sffamily\small created with \texttt{genealogytree}};
