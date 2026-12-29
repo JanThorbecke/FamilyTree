@@ -3,8 +3,8 @@ import re
 from pathlib import Path
 
 
-SOURCE = Path("/Users/jan/src/Tree/thorbecke.graph")
-OUTPUT = Path("/Users/jan/src/Tree/thorbecke.ged")
+SOURCE = Path("/Users/jan/src/FamilyTree/thorbecke.graph")
+OUTPUT = Path("/Users/jan/src/FamilyTree/thorbecke.ged")
 
 
 def strip_comments(text):
