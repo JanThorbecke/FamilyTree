@@ -1,0 +1,84 @@
+% !TEX TS-program = lualatex
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{incgraph}
+\usepackage{lmodern}
+\usepackage[paperwidth=450mm,paperheight=180mm]{geometry}
+\usepackage[english]{babel}
+\usepackage{hyperref}
+\usepackage[all]{genealogytree}
+\usepackage[svgnames]{xcolor}
+\usetikzlibrary{backgrounds}
+
+\hypersetup{
+  pdftitle={Unconnected Thorbecke family trees},
+  pdfsubject={genealogy trees and graphs},
+  pdfkeywords={genealogy, trees}
+}
+\gtrset{language=english}
+
+\begin{document}
+\begin{inctext}
+\tcbset{
+  male/.style={sharp corners,colframe=blue,colback=blue!10,
+    watermark text=\gtrSymbolsSetDraw{blue!30}},
+  female/.style={arc=4pt,colframe=red,colback=red!10,
+    watermark text=\gtrSymbolsSetDraw{red!30}},
+  neuter/.style={arc=2pt,colframe=black!80!white,colback=black!5,
+    watermark text=\gtrSymbolsSetDraw{black!20}}
+}
+\begin{tikzpicture}
+\genealogytreeinput[
+  template=database pole,
+  parent distance in child graph=0.5mm,
+  database format=medium marriage above,
+  date format=dd.mm.yyyy
+]{thorbecke-bob.graph}
+
+\begin{scope}[shift={([yshift=-2cm]current bounding box.south west)}]
+\genealogytreeinput[
+  template=database pole,
+  parent distance in child graph=0.5mm,
+  database format=medium marriage above,
+  date format=dd.mm.yyyy
+]{thorbecke-chrystyna.graph}
+\end{scope}
+
+\begin{scope}[shift={([yshift=-2cm]current bounding box.south west)}]
+\genealogytreeinput[
+  template=database pole,
+  parent distance in child graph=0.5mm,
+  database format=medium marriage above,
+  date format=dd.mm.yyyy
+]{thorbecke-joseph.graph}
+\end{scope}
+
+\begin{scope}[shift={([yshift=-2cm]current bounding box.south west)}]
+\genealogytreeinput[
+  template=database pole,
+  parent distance in child graph=0.5mm,
+  database format=medium marriage above,
+  date format=dd.mm.yyyy
+]{thorbecke-joseph-frank.graph}
+\end{scope}
+
+\begin{scope}[shift={([yshift=-2cm]current bounding box.south west)}]
+\genealogytreeinput[
+  template=database pole,
+  parent distance in child graph=0.5mm,
+  database format=medium marriage above,
+  date format=dd.mm.yyyy
+]{thorbecke-wolfgang.graph}
+\end{scope}
+
+\begin{scope}[on background layer]
+\path[top color=green!5!white,bottom color=green!20!white]
+  ([xshift=-1cm,yshift=-1.16cm]current bounding box.south west)
+    rectangle ([xshift=1.16cm,yshift=1cm]current bounding box.north east);
+\end{scope}
+\path[draw=gtr_Blue_5,double,line width=2pt,double distance=1pt,rounded corners=6pt]
+  ([xshift=3mm,yshift=3mm]current bounding box.south west)
+    rectangle ([xshift=-3mm,yshift=-3mm]current bounding box.north east);
+\end{tikzpicture}
+\end{inctext}
+\end{document}

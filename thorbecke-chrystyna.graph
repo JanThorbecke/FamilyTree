@@ -1,0 +1,41 @@
+% The connection to the other Thorbecke trees is unknown.
+% https://www.legacy.com/us/obituaries/troyrecord/name/chrystyna-thorbecke-obituary?id=15213393
+child{
+  g{male,
+    name={Stefan Konowalczuk}
+  }
+  p{female,
+    name={Mary Klym}
+  }
+  child{
+    g{female,
+      name={Chrystyna Mary "Chrys" Konowalczuk Thorbecke},
+      birth={1964-07-19}{Troy, New York},
+      death={2019-06-29}{Bloomington, Indiana},
+      comment={\href{https://www.legacy.com/us/obituaries/troyrecord/name/chrystyna-thorbecke-obituary?id=15213393}{Legacy obituary}}
+    }
+    union{
+      p{male,
+        name={Leo Thorbecke}
+      }
+    }
+    union{
+      p{male,
+        name={David Kilcullen}
+      }
+      child{
+        g{male,
+          name={Daniel Patrick Kilcullen}
+        }
+      }
+    }
+    % The obituary names Sophia as Chrystyna's daughter, but does not name her father.
+    union{
+      child{
+        g{female,
+          name={Sophia Bella Luna Thorbecke}
+        }
+      }
+    }
+  }
+}

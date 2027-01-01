@@ -1,0 +1,97 @@
+% The connection to the main Thorbecke tree is unknown.
+% https://www.findagrave.com/memorial/74611826/joseph_heinrich-thorbecke
+child{
+  g{male,
+    name={Joseph Heinrich Thorbecke},
+    birth={1803-04-25}{Germany},
+    death={1880-04-07}{}
+  }
+  p{female,
+    name={Anna Maria Catharina Thorbecke},
+    birth={1813}{},
+    death={1871-05-14}{}
+  }
+  % https://www.findagrave.com/memorial/114723421/joseph-thorbecke
+  % MyHeritage PDF, pp. 1--2: marriage in 1865 and nine children.
+  child{
+    g{male,
+      name={Joseph Thorbecke},
+      birth={1837-06-10}{Germany},
+      death={1920-04-17}{Evansville, Indiana},
+      comment={MyHeritage reports nine children}
+    }
+    p{female,
+      name={Frances Briggen},
+      birth={1843-02-14}{Ohio},
+      death={1929-01-20}{Evansville, Indiana},
+      marriage={1865}{Indiana}
+    }
+    % https://www.findagrave.com/memorial/124141711/frank_b-thorbecke
+    child{
+      g{male,
+        name={Frank B. Thorbecke},
+        birth={1867-07-29}{},
+        death={1951-02-02}{}
+      }
+      p{female,
+        name={Elizabeth Wagner},
+        birth={1867-12-31}{},
+        death={1946-05-23}{Vanderburgh County, Indiana}
+      }
+      % https://www.findagrave.com/memorial/124141833/edward_clements-thorbecke
+      child{
+        g{male,
+          name={Edward Clements Thorbecke},
+          birth={1895}{},
+          death={1954-02-18}{Vanderburgh County, Indiana}
+        }
+        p{female,
+          name={Anna Laura O'Daniel},
+          birth={1896}{Union County, Kentucky},
+          death={1952-06-03}{Evansville, Indiana}
+        }
+        % https://www.findagrave.com/memorial/143556595/james_edward-thorbecke
+        % https://www.findagrave.com/memorial/143556002/elnora_e-thorbecke
+        child{
+          g{male,
+            name={James Edward Thorbecke},
+            birth={1921-10-22}{Evansville, Indiana},
+            death={1982-02-03}{Evansville, Indiana}
+          }
+          p{female,
+            name={Elnora E. Kuhr},
+            birth={1923-01-27}{Indiana},
+            death={1994-04-02}{Evansville, Indiana}
+          }
+          % https://www.legacy.com/us/obituaries/name/robert-thorbecke-obituary?id=60304964
+          child{
+            g{male,
+              name={Robert J. "Bob" Thorbecke},
+              birth={1952-11-29}{Evansville, Indiana},
+              death={2025-12-13}{Fort Branch, Indiana},
+              comment={\href{https://www.legacy.com/us/obituaries/name/robert-thorbecke-obituary?id=60304964}{Legacy obituary}}
+            }
+            p{female,
+              name={Patricia (Becker) Thorbecke}
+            }
+            child{
+              g{male,
+                name={Jason Thorbecke}
+              }
+            }
+            child{
+              g{male,
+                name={Adam Thorbecke}
+              }
+            }
+            child{
+              g{male,
+                name={Luke Thorbecke}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

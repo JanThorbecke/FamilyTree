@@ -1368,14 +1368,15 @@ child{
                       }
                       %
                       % Generation 11
-                      % Cornell reports one son died before 2026, but does not identify him.
+                      % https://www.legacy.com/us/obituaries/advocate-news/name/jon-thorbecke-obituary?id=52267616
                       child{
                         g{
                           male,
-                          name={11h John Patrick},
+                          name={11h Jon (John) Patrick},
                           birth={1960-08-07}{Ames, Iowa, USA},
-                          death={2023-06-?}{},
-                          profession={Forestry and timber trade}
+                          death={2023-06-22}{},
+                          profession={Forestry and timber trade},
+                          comment={\href{https://www.legacy.com/us/obituaries/advocate-news/name/jon-thorbecke-obituary?id=52267616}{Legacy obituary}}
                         }
                       }
                       child{

@@ -1,0 +1,61 @@
+% The connection to the other Thorbecke trees is unknown.
+% MyHeritage PDF, p. 3: Joseph and Anna married in 1876 and had five children.
+% https://www.findagrave.com/memorial/18540474/hugo_august-thorbecke
+child{
+  g{male,
+    name={Joseph Thorbecke},
+    birth={1851}{},
+    comment={MyHeritage reports five children}
+  }
+  p{female,
+    name={Anna Lampkin},
+    marriage={1876}{}
+  }
+  % https://www.lamontmortuary.com/obituaries/3263817
+  child{
+    g{male,
+      name={Hugo Thorbecke}
+    }
+    p{female,
+      name={Lucy Thorbecke}
+    }
+    child{
+      g{male,
+        name={Joseph Hugo Thorbecke},
+        birth={1922-11-10}{Jerome, Arizona},
+        death={2015-08-02}{Globe, Arizona},
+        profession={Accountant},
+        comment={Sister: Mary O'Leary\\\href{https://www.lamontmortuary.com/obituaries/3263817}{Obituary}}
+      }
+      union{
+        p{female,
+          name={Dorcas Thorbecke}
+        }
+      }
+      % The obituary names Joseph's children without identifying their mother.
+      union{
+        child{
+          g{male,
+            name={Joseph Kirk Thorbecke}
+          }
+        }
+        child{
+          g{female,
+            name={Joleen Parry}
+          }
+          p{male,
+            name={Donald Parry}
+          }
+        }
+      }
+    }
+  }
+  % MyHeritage calls her Alma Ray; Find a Grave names her Alma Sanderson.
+  % https://www.findagrave.com/memorial/23238062/alma-sanderson
+  child{
+    g{female,
+      name={Alma Thorbecke},
+      comment={MyHeritage: Alma Ray; Find a Grave: Alma Sanderson}
+    }
+  }
+}

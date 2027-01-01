@@ -1,0 +1,9 @@
+% MyHeritage PDF, p. 17: Florida, Collier County deaths collection.
+% The connection to the other Thorbecke trees is unknown.
+child{
+  g{male,
+    name={Joseph Frank Thorbecke},
+    death={1983}{Florida},
+    comment={\href{https://www.myheritage.pl/names/joseph_thorbecke}{MyHeritage record}}
+  }
+}

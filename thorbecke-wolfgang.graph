@@ -1,0 +1,27 @@
+% The connection to the other Thorbecke trees is unknown.
+% https://trauer.sueddeutsche.de/traueranzeige/wolfgang-thorbecke
+% The notice names Marlene Thorbecke (nee Linden), Katja Sch\"opf (nee
+% Thorbecke), Lorenz, Franziska, Michl Thorbecke, Luca and Traudl Linden.
+child{
+  g{male,
+    name={Wolfgang Thorbecke},
+    birth={1932-04-18}{},
+    death={2012-05-24}{},
+    comment={\href{https://trauer.sueddeutsche.de/traueranzeige/wolfgang-thorbecke}{Memorial notice}}
+  }
+  p{female,
+    name={Marlene Linden}
+  }
+  child{
+    g{female,
+      name={Katja Thorbecke (Sch\"opf)},
+      comment={Named in the notice with Lorenz and Franziska}
+    }
+  }
+  child{
+    g{male,
+      name={Michl Thorbecke},
+      comment={Named in the notice with Luca\\\href{https://www2.theapolis.de/de/leute/149577-michl-thorbecke}{Theapolis profile (unverified)}}
+    }
+  }
+}
